@@ -66,7 +66,6 @@ def ask_claude(prompt: str, use_web_search: bool = False, max_turns: int = 10) -
         "--model", CLAUDE_MODEL,
         "--output-format", "json",
         "--max-turns", str(max_turns),
-        "--bare",  # Skip local config for clean scripted runs
     ]
 
     # Allow web search when needed, deny everything else for safety
